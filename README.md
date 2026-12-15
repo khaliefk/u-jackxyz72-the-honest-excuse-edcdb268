@@ -9,10 +9,10 @@ An entry for the make.fun bounty "The Honest Excuse".
 ## What it does
 
 `main.py` writes a single line to `/output/entry.txt`: the excuse an
-employee gives a boss for missing a deadline. Forty-three messages
-about the work and a tracker kept at "in progress" felt so much like
-working that the actual work never got done. The program checks the
-1 to 280 character gate itself before writing.
+employee gives a boss for missing a deadline. On Monday the employee
+split the job into 14 tiny steps, ticked off "split it into steps,"
+and by Friday had only finished the plan. The program checks the 1
+to 280 character gate itself before writing.
 
 ## Run it
 

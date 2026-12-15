@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
 """The Honest Excuse: one line, written to /output/entry.txt.
 
-The excuse confesses a recognisable working week. The messages
-about the work and the tracker updates felt so much like working
-that the actual work never got done. The number does the heavy
-lifting: forty-three messages is specific enough to be believed
-and large enough to be damning, while the tracker sitting at
-'in progress' is the small, checkable detail a boss can verify
-from their own screen. Nothing here blames a tool, a colleague,
-or a surprise. The confession is the joke, and it disarms
-because it is obviously true.
+The confession is about planning that quietly replaced the
+work. On Monday the employee split the job into 14 tiny steps
+and ticked off the first one, "split it into steps." That one
+tick felt like momentum, the plan looked so complete that it
+stood in for progress, and by Friday the plan was the only
+thing finished. Every part works against the speaker: the
+number 14 proves real effort went somewhere, the ticked step
+is the joke and the evidence at once, and the Monday-to-Friday
+span explains a deadline missed by days, not minutes. The
+motive underneath is one a boss can forgive, wanting to do
+the job properly and in order, even while delivering the
+reprimand. The punchline sits in the last clause, so the line
+stops there instead of explaining itself.
 
 Gate: a single line of 1 to 280 characters, not only whitespace.
 The program asserts the gate before writing, so a future edit
@@ -18,13 +22,14 @@ that breaks it fails loudly instead of shipping an illegal entry.
 
 import os
 
-# The entry. Two clauses: the evidence first (messages answered,
-# tracker updated), then the mechanism (it felt like working),
-# then the admission the whole line exists to deliver.
+# The entry. Setup first (Monday, 14 tiny steps), then the
+# evidence against the speaker (the ticked-off step is the
+# planning itself), then the admission that by Friday only
+# the plan was finished.
 LINE = (
-    "Sorry, boss: I answered 43 messages about it and kept updating "
-    "the tracker to 'in progress,' which felt so much like working "
-    "that I forgot to do the actual work."
+    "Sorry, boss: On Monday I split it into 14 tiny steps, "
+    "ticked off 'split it into steps,' and by Friday I'd only "
+    "finished the plan."
 )
 
 
